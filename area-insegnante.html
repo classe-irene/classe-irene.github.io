@@ -35,7 +35,27 @@ async function apri(chiave) {
   // Aspetto che la pagina di accesso sia caricata del tutto: se scrivo prima, il browser
   // aggiunge il contenuto a quello vecchio invece di sostituirlo (testata doppia).
   if (document.readyState !== "complete") await new Promise((ok) => addEventListener("load", ok, { once: true }));
-  document.open(); document.write(new TextDecoder().decode(testo)); document.close();
+  document.open();
+  try { document.write(new TextDecoder().decode(testo)); } catch (e) { console.warn(e); }
+  document.close();
+  proteggi();
+}
+const chiaveSalvata = () => { try { return localStorage.getItem(CHIAVE) || sessionStorage.getItem(CHIAVE); } catch { return null; } };
+const dimentica = () => { try { localStorage.removeItem(CHIAVE); sessionStorage.removeItem(CHIAVE); } catch {} };
+// Dopo "Esci" l'area deve chiedere di nuovo la password, sempre.
+function proteggi() {
+  // "Esci": dimentico la chiave e SOSTITUISCO la pagina (location.replace), così la freccia
+  // "Indietro" del browser non riporta dentro l'area già aperta.
+  document.addEventListener("click", (ev) => {
+    if (!ev.target.closest || !ev.target.closest("#esci, #esci-alto")) return;
+    ev.preventDefault(); ev.stopImmediatePropagation();
+    dimentica(); location.replace("index.html");
+  }, true);
+  // Il browser può rimostrare la pagina tenuta in memoria (freccia Indietro): se nel frattempo
+  // si è usciti, ricarico, e la pagina richiede la password.
+  addEventListener("pageshow", (ev) => { if (ev.persisted && !chiaveSalvata()) location.reload(); });
+  // Area aperta anche in un'altra scheda: quando si esce da una, si chiudono anche le altre.
+  addEventListener("storage", (ev) => { if ((ev.key === CHIAVE || ev.key === null) && !chiaveSalvata()) location.reload(); });
 }
 async function daPassword(pw) {
   const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveKey"]);
@@ -51,10 +71,10 @@ fetch(location.pathname, { cache: "no-store" }).then((r) => r.text()).then((t) =
     location.replace(u.href);
   }
 }).catch(() => {});
-const ricordata = (() => { try { return localStorage.getItem(CHIAVE) || sessionStorage.getItem(CHIAVE); } catch { return null; } })();
+const ricordata = chiaveSalvata();
 // Chiave non più valida (per esempio dopo un cambio di password): la dimentico e chiedo la password.
 if (ricordata) crypto.subtle.importKey("raw", da64(ricordata), "AES-GCM", true, ["decrypt"]).then(apri)
-  .catch(() => { try { localStorage.removeItem(CHIAVE); sessionStorage.removeItem(CHIAVE); } catch {} });
+  .catch(dimentica);
 creaTestata("cinque");
 document.getElementById("accesso").addEventListener("submit", async (ev) => {
   ev.preventDefault();
