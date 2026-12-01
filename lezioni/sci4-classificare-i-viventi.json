@@ -1,0 +1,622 @@
+{
+  "titolo": "Classificare i viventi",
+  "emoji": "🗂️",
+  "materia": "scienze",
+  "classe": 4,
+  "introduzione": "Gli scienziati mettono in ordine tutti i viventi, in gruppi con un nome. Scopriamo la piramide dei gruppi, i cinque regni, le monere, i protisti e i funghi.",
+  "storia": {
+    "personaggio": "👩‍🔬",
+    "testo": "Ciao, sono Nina, la naturalista!\nNel mio museo ci sono tantissimi viventi: farfalle, funghi, batteri, animali…\nOggi li mettiamo in ordine insieme, ognuno nella sua scatola giusta.",
+    "immagini": [
+      "🦋 farfalle",
+      "🍄 funghi",
+      "🪀 batteri",
+      "🗂️ scatole"
+    ],
+    "missione": "Aiutate Nina a mettere in ordine il museo dei viventi. Alla fine vincete la figurina della farfalla!"
+  },
+  "premio": "🦋",
+  "parole_chiave": [
+    "🗂️ classificare",
+    "👑 regno",
+    "🐺 specie",
+    "🌍 cinque regni",
+    "1️⃣ unicellulari",
+    "🔢 pluricellulari",
+    "🪀 monere",
+    "🧿 protisti",
+    "🍄 funghi",
+    "🕸️ micelio",
+    "💨 spore"
+  ],
+  "sezioni": [
+    {
+      "titolo": "🗂️ Classificare: mettere in ordine",
+      "immagine": "🗂️",
+      "testo": "I viventi sono tantissimi e tutti diversi.\nGli scienziati cercano in che cosa si somigliano.\nPoi li mettono in gruppi e danno a ogni gruppo un nome.\nQuesto si chiama classificare.\nCosì gli scienziati di tutto il mondo si capiscono.",
+      "immagini": [
+        "🦋 viventi",
+        "🔍 si somigliano",
+        "🗂️ gruppi",
+        "🏷️ nome",
+        "🌍 tutto il mondo"
+      ],
+      "animazione": {
+        "tipo": "sequenza",
+        "video": true,
+        "titolo": "che cosa vuol dire classificare",
+        "passi": [
+          {
+            "figure": "🧸 📚 🧦 ✏️ 🚗",
+            "testo": "Nella tua stanza ci sono tanti oggetti, tutti mescolati. Come trovi subito quello che cerchi?"
+          },
+          {
+            "figure": "🧸 🚗 → 📦",
+            "testo": "Metti insieme le cose che si somigliano: i giochi in una scatola…"
+          },
+          {
+            "figure": "📚 ✏️ → 🎒",
+            "testo": "…e i libri e le matite nello zaino. Hai classificato!"
+          },
+          {
+            "figure": "🦋 🐞 🐝 🐜",
+            "testo": "Gli scienziati fanno così con i viventi. Guardano bene in che cosa si somigliano: questi, per esempio, sono tutti insetti."
+          },
+          {
+            "figure": "🗂️ 🏷️",
+            "testo": "Mettono i viventi in gruppi e danno a ogni gruppo un nome."
+          },
+          {
+            "figure": "🌍 🤝",
+            "testo": "Il nome è uguale in tutto il mondo: così gli scienziati si capiscono!"
+          }
+        ]
+      },
+      "scopri": [
+        {
+          "fronte": "🐞 Organismo",
+          "retro": "🌱 Vuol dire essere vivente: una pianta, un animale, un fungo…"
+        },
+        {
+          "fronte": "🗂️ Classificare",
+          "retro": "📦 Mettere i viventi in gruppi, secondo come si somigliano."
+        },
+        {
+          "fronte": "🏷️ Il nome",
+          "retro": "🌍 Ogni gruppo ha un nome, uguale in tutto il mondo."
+        }
+      ]
+    },
+    {
+      "titolo": "🔻 Dal regno alla specie",
+      "immagine": "🔻",
+      "testo": "I gruppi sono come una piramide rovesciata.\nIn alto c'è il regno: un gruppo grandissimo, con viventi che si somigliano poco.\nScendendo, i gruppi diventano più piccoli e i viventi più simili.\nIn fondo c'è la specie: viventi molto simili, che possono avere figli insieme.",
+      "immagini": [
+        "🔻 piramide",
+        "👑 regno",
+        "🦈 squalo",
+        "🐝 ape",
+        "🐺 specie",
+        "🐺 lupo"
+      ],
+      "animazione": {
+        "tipo": "scena",
+        "scena": "piramide",
+        "video": true,
+        "titolo": "la piramide dei viventi"
+      },
+      "scopri": [
+        {
+          "fronte": "👑 Regno",
+          "retro": "🌍 Il gruppo più grande. Gli animali sono un regno."
+        },
+        {
+          "fronte": "🍼 Classe",
+          "retro": "🐻 Per esempio i mammiferi: allattano i piccoli."
+        },
+        {
+          "fronte": "👪 Famiglia",
+          "retro": "🦊 Per esempio i canidi: volpe, lupo e cane, come cugini."
+        },
+        {
+          "fronte": "🐺 Specie",
+          "retro": "🐺 Il gruppo più piccolo: i lupi possono avere cuccioli tra loro."
+        }
+      ],
+      "pensa": {
+        "domanda": "Perché lo squalo e il lupo stanno nello stesso regno, ma non nella stessa specie?",
+        "risposta": "Perché sono tutti e due animali: il regno è un gruppo grandissimo. Ma sono molto diversi e non possono avere cuccioli insieme, quindi non sono della stessa specie."
+      }
+    },
+    {
+      "titolo": "🌍 I cinque regni",
+      "immagine": "🌍",
+      "testo": "Tutti i viventi sono divisi in cinque regni.\nMonere e protisti sono unicellulari: hanno una sola cellula.\nFunghi, piante e animali sono pluricellulari: hanno tante cellule.\nGli scienziati studiano sempre: a volte scoprono parentele nuove!",
+      "immagini": [
+        "🌍 cinque regni",
+        "🪀 monere",
+        "🧿 protisti",
+        "🍄 funghi",
+        "🌳 piante",
+        "🐒 animali"
+      ],
+      "animazione": {
+        "tipo": "scena",
+        "scena": "cinque_regni",
+        "video": true,
+        "titolo": "i cinque regni"
+      },
+      "curiosita": "🦛 L'ippopotamo sembra un cugino del maiale. Invece gli scienziati hanno scoperto che è un cugino della balena 🐋!",
+      "pensa": {
+        "domanda": "Perché gli scienziati a volte cambiano la classificazione?",
+        "risposta": "Perché studiano le cellule e le istruzioni nel nucleo e scoprono parentele nuove. Per esempio: l'ippopotamo è parente della balena!"
+      }
+    },
+    {
+      "titolo": "🦠 Le monere",
+      "immagine": "🪀",
+      "testo": "Le monere sono quasi tutte batteri.\nSono invisibili a occhio nudo: hanno una sola cellula, piccola e semplice.\nLa loro cellula non ha il nucleo.\nSono i viventi più antichi della Terra e vivono dappertutto.",
+      "immagini": [
+        "🪀 batterio",
+        "🔬 microscopio",
+        "🌍 antichissimi"
+      ],
+      "animazione": {
+        "tipo": "scena",
+        "scena": "batterio",
+        "video": true,
+        "titolo": "com'è fatto un batterio"
+      },
+      "scopri": [
+        {
+          "fronte": "🌊 Cianobatteri",
+          "retro": "☀️ Fanno da soli il loro cibo e producono ossigeno, come le piante."
+        },
+        {
+          "fronte": "🥛 Batteri utili",
+          "retro": "😋 Ci aiutano a fare lo yogurt."
+        },
+        {
+          "fronte": "🤒 Batteri dannosi",
+          "retro": "💊 Alcuni fanno ammalare piante, animali e persone."
+        },
+        {
+          "fronte": "🍂 Decompositori",
+          "retro": "♻️ Trasformano i resti dei viventi morti e li restituiscono al terreno."
+        }
+      ]
+    },
+    {
+      "titolo": "💧 I protisti",
+      "immagine": "🧿",
+      "testo": "Anche i protisti hanno una sola cellula.\nLa loro cellula però è come quella animale o come quella vegetale.\nVivono quasi tutti nell'acqua e si muovono con ciglia o flagelli.\nNel mare formano il plancton, il cibo di tanti animali.",
+      "immagini": [
+        "🧿 protozoo",
+        "🔆 alga",
+        "🌊 acqua",
+        "🐋 plancton"
+      ],
+      "animazione": {
+        "tipo": "sequenza",
+        "video": true,
+        "titolo": "i tre gruppi di protisti",
+        "passi": [
+          {
+            "figure": "🔆 ☀️ 💨",
+            "testo": "Le alghe unicellulari hanno la cellula di tipo vegetale. Con la luce del sole fanno il loro cibo e producono ossigeno."
+          },
+          {
+            "figure": "🧿 → 🪀",
+            "testo": "I protozoi hanno la cellula di tipo animale. Prendono il cibo dall'acqua o catturano altri esseri piccolissimi."
+          },
+          {
+            "figure": "🦟 → 🤒",
+            "testo": "Alcuni protozoi fanno ammalare. Il plasmodio vive in certe zanzare e porta la malaria."
+          },
+          {
+            "figure": "🍥 🍂",
+            "testo": "I funghi mucillaginosi sono protisti speciali: le loro cellule si uniscono e formano una gelatina che striscia!"
+          },
+          {
+            "figure": "🔆 🧿 → 🐟 🐋",
+            "testo": "Nel mare tanti protisti formano il plancton. È il cibo di pesci e balene!"
+          }
+        ]
+      },
+      "scopri": [
+        {
+          "fronte": "🔆 Alghe unicellulari",
+          "retro": "🥬 Cellula vegetale: fanno la fotosintesi e producono ossigeno."
+        },
+        {
+          "fronte": "🧿 Protozoi",
+          "retro": "🧫 Cellula animale: catturano il cibo. Alcuni fanno ammalare."
+        },
+        {
+          "fronte": "🍥 Funghi mucillaginosi",
+          "retro": "🐌 Formano una gelatina che striscia sul terreno umido."
+        }
+      ]
+    },
+    {
+      "titolo": "🍄 I funghi",
+      "immagine": "🍄",
+      "testo": "I funghi vivono fermi nel terreno, in posti umidi.\nNon sono piante: non hanno i cloroplasti e non fanno da soli il loro cibo.\nSi nutrono dei resti di piante e animali morti.\nIl vero fungo è sotto terra: il micelio, fatto di filamenti chiamati ife.",
+      "immagini": [
+        "🍄 fungo",
+        "💧 umido",
+        "🍂 resti",
+        "🕸️ micelio"
+      ],
+      "animazione": {
+        "tipo": "scena",
+        "scena": "fungo",
+        "video": true,
+        "titolo": "la vita di un fungo"
+      },
+      "scopri": [
+        {
+          "fronte": "🕸️ Ife e micelio",
+          "retro": "🌱 Filamenti sotto terra: insieme sono il micelio, il vero fungo."
+        },
+        {
+          "fronte": "🍄 Corpo fruttifero",
+          "retro": "👀 La parte che vediamo: cappello, lamelle e gambo."
+        },
+        {
+          "fronte": "💨 Spore",
+          "retro": "🌬️ Piccolissime: il vento le porta lontano e nascono funghi nuovi."
+        }
+      ],
+      "pensa": {
+        "domanda": "Perché i funghi non sono piante?",
+        "risposta": "Perché non hanno i cloroplasti: non possono fare da soli il loro cibo con la luce del sole. Si nutrono dei resti di piante e animali morti."
+      }
+    }
+  ],
+  "esercizi": [
+    {
+      "tipo": "scelta",
+      "immagine": "🗂️",
+      "domanda": "Che cosa vuol dire classificare?",
+      "opzioni": [
+        "🗂️ mettere i viventi in gruppi",
+        "🔬 guardare al microscopio",
+        "✏️ disegnare i viventi"
+      ],
+      "corretta": 0,
+      "spiegazione": "Classificare vuol dire mettere i viventi in gruppi, secondo come si somigliano."
+    },
+    {
+      "tipo": "vero_falso",
+      "immagine": "🌍",
+      "affermazione": "I nomi dei gruppi sono uguali in tutto il mondo.",
+      "corretta": true,
+      "spiegazione": "Sì! Così gli scienziati di tutto il mondo si capiscono."
+    },
+    {
+      "tipo": "ordina",
+      "immagine": "🔻",
+      "domanda": "Metti in ordine i gruppi, dal più grande al più piccolo.",
+      "elementi": [
+        "👑 regno",
+        "🦴 phylum",
+        "🍼 classe",
+        "🥩 ordine",
+        "👪 famiglia",
+        "🐕 genere",
+        "🐺 specie"
+      ]
+    },
+    {
+      "tipo": "scelta",
+      "immagine": "👑",
+      "domanda": "Qual è il gruppo più grande?",
+      "opzioni": [
+        "👑 il regno",
+        "🐺 la specie",
+        "👪 la famiglia"
+      ],
+      "corretta": 0,
+      "spiegazione": "Il regno è in alto nella piramide: è il gruppo più grande."
+    },
+    {
+      "tipo": "scelta",
+      "immagine": "🐺",
+      "domanda": "Due viventi possono avere figli insieme. Sono della stessa…",
+      "opzioni": [
+        "🐺 specie",
+        "👑 regno"
+      ],
+      "corretta": 0,
+      "spiegazione": "La specie è il gruppo più piccolo: viventi molto simili che possono avere figli insieme."
+    },
+    {
+      "tipo": "mescolata",
+      "immagine": "🧩",
+      "domanda": "Rimetti in ordine la parola.",
+      "parola": "SPECIE",
+      "indizio": "🐺 Il gruppo più piccolo della piramide"
+    },
+    {
+      "tipo": "categorie",
+      "immagine": "🧺",
+      "domanda": "Quante cellule hanno?",
+      "categorie": [
+        "1️⃣ Una sola cellula",
+        "🔢 Tante cellule"
+      ],
+      "elementi": [
+        {
+          "testo": "🪀 monere",
+          "categoria": "1️⃣ Una sola cellula"
+        },
+        {
+          "testo": "🧿 protisti",
+          "categoria": "1️⃣ Una sola cellula"
+        },
+        {
+          "testo": "🍄 funghi",
+          "categoria": "🔢 Tante cellule"
+        },
+        {
+          "testo": "🌳 piante",
+          "categoria": "🔢 Tante cellule"
+        },
+        {
+          "testo": "🐒 animali",
+          "categoria": "🔢 Tante cellule"
+        }
+      ]
+    },
+    {
+      "tipo": "abbina",
+      "immagine": "🔗",
+      "domanda": "Unisci il vivente al suo regno.",
+      "coppie": [
+        [
+          "🪀 batterio",
+          "monere"
+        ],
+        [
+          "🧿 protozoo",
+          "protisti"
+        ],
+        [
+          "🍄 porcino",
+          "funghi"
+        ],
+        [
+          "🌳 quercia",
+          "piante"
+        ]
+      ]
+    },
+    {
+      "tipo": "memory",
+      "immagine": "🧠",
+      "domanda": "Memory: trova il regno e il suo vivente.",
+      "coppie": [
+        [
+          "🪀 monere",
+          "🪀 batterio"
+        ],
+        [
+          "🧿 protisti",
+          "🔆 alga"
+        ],
+        [
+          "🍄 funghi",
+          "🍄 fungo"
+        ],
+        [
+          "🐒 animali",
+          "🦀 granchio"
+        ]
+      ]
+    },
+    {
+      "tipo": "intruso",
+      "immagine": "🔍",
+      "domanda": "Trova l'intruso: chi NON ha una sola cellula?",
+      "elementi": [
+        "🪀 batterio",
+        "🧿 protozoo",
+        "🐺 lupo",
+        "🔆 alga unicellulare"
+      ],
+      "intruso": 2,
+      "spiegazione": "Il lupo è un animale: ha tantissime cellule."
+    },
+    {
+      "tipo": "vero_falso",
+      "immagine": "🦛",
+      "affermazione": "L'ippopotamo è un cugino della balena.",
+      "corretta": true,
+      "spiegazione": "Sì! Gli scienziati lo hanno scoperto studiando le cellule."
+    },
+    {
+      "tipo": "etichette",
+      "immagine": "🪀",
+      "domanda": "Metti il nome su ogni parte del batterio.",
+      "disegno": "assets/disegni/batterio-numeri.svg",
+      "parti": [
+        "parete",
+        "membrana",
+        "citoplasma",
+        "nucleoide",
+        "flagello"
+      ]
+    },
+    {
+      "tipo": "scelta",
+      "immagine": "🪀",
+      "domanda": "La cellula delle monere ha il nucleo?",
+      "opzioni": [
+        "👎 no, non ha il nucleo",
+        "👍 sì, un nucleo grande"
+      ],
+      "corretta": 0,
+      "spiegazione": "Le monere hanno il nucleoide, ma non un vero nucleo."
+    },
+    {
+      "tipo": "abbina",
+      "immagine": "🔗",
+      "domanda": "Unisci la parte del batterio al suo lavoro.",
+      "coppie": [
+        [
+          "🛡️ parete",
+          "protegge"
+        ],
+        [
+          "🌀 flagello",
+          "fa muovere"
+        ],
+        [
+          "📜 nucleoide",
+          "tiene le istruzioni"
+        ]
+      ]
+    },
+    {
+      "tipo": "acchiappa",
+      "immagine": "🎯",
+      "domanda": "Acchiappa le cose che fanno i batteri utili!",
+      "giusti": [
+        "🥛 yogurt",
+        "♻️ decompongono",
+        "💨 ossigeno"
+      ],
+      "sbagliati": [
+        "🤒 malattie",
+        "🍄 funghi",
+        "🔥 fuoco"
+      ]
+    },
+    {
+      "tipo": "completa",
+      "immagine": "✏️",
+      "domanda": "Completa, come sul libro.",
+      "testo": "L'unica cellula delle [monere] non ha né nucleo né organuli. I [cianobatteri] sono monere che fabbricano da sé il proprio nutrimento.",
+      "distrattori": [
+        "funghi",
+        "protozoi"
+      ]
+    },
+    {
+      "tipo": "categorie",
+      "immagine": "🧺",
+      "domanda": "Com'è la cellula di questi protisti?",
+      "categorie": [
+        "🥬 Tipo vegetale",
+        "🧫 Tipo animale"
+      ],
+      "elementi": [
+        {
+          "testo": "🔆 alghe unicellulari",
+          "categoria": "🥬 Tipo vegetale"
+        },
+        {
+          "testo": "🧿 protozoi",
+          "categoria": "🧫 Tipo animale"
+        },
+        {
+          "testo": "🍥 funghi mucillaginosi",
+          "categoria": "🧫 Tipo animale"
+        }
+      ]
+    },
+    {
+      "tipo": "vero_falso",
+      "immagine": "🦟",
+      "affermazione": "Il plasmodio è un protozoo che porta la malaria.",
+      "corretta": true,
+      "spiegazione": "Sì: vive in alcune zanzare e con la puntura entra nel nostro corpo."
+    },
+    {
+      "tipo": "completa",
+      "immagine": "✏️",
+      "domanda": "Completa.",
+      "testo": "Gli esseri unicellulari con la cellula di tipo animale o vegetale sono i [protisti]. Molti vivono nel mare e fanno parte del [plancton].",
+      "distrattori": [
+        "batteri",
+        "micelio"
+      ]
+    },
+    {
+      "tipo": "vero_falso",
+      "immagine": "🍄",
+      "affermazione": "I funghi sono piante perché sono fermi nel terreno.",
+      "corretta": false,
+      "spiegazione": "No: i funghi non hanno i cloroplasti e non fanno da soli il cibo. Sono un regno a parte."
+    },
+    {
+      "tipo": "etichette",
+      "immagine": "🍄",
+      "domanda": "Metti il nome su ogni parte del fungo.",
+      "disegno": "assets/disegni/fungo-numeri.svg",
+      "parti": [
+        "cappello",
+        "lamelle",
+        "gambo",
+        "ife",
+        "spore"
+      ]
+    },
+    {
+      "tipo": "ordina",
+      "immagine": "🔄",
+      "domanda": "Metti in ordine la vita del fungo, come nel video.",
+      "elementi": [
+        "🕸️ sotto terra crescono le ife",
+        "🍄 spunta il corpo fruttifero",
+        "💨 le spore volano via",
+        "🌱 nasce un fungo nuovo"
+      ]
+    },
+    {
+      "tipo": "completa",
+      "immagine": "✏️",
+      "domanda": "Completa, come sul libro.",
+      "testo": "Il fungo che vediamo si chiama [corpo fruttifero] e produce le [spore]. L'insieme delle ife forma il [micelio].",
+      "distrattori": [
+        "nucleo",
+        "flagello"
+      ]
+    },
+    {
+      "tipo": "crucipuzzle",
+      "immagine": "🔎",
+      "domanda": "Crucipuzzle: trova le parole della lezione.",
+      "parole": [
+        "👑 regno",
+        "🐺 specie",
+        "🪀 monere",
+        "🍄 funghi",
+        "💨 spore"
+      ]
+    },
+    {
+      "tipo": "indovina",
+      "immagine": "🎈",
+      "domanda": "Indovina la parola!",
+      "parola": "MICELIO",
+      "indizio": "🕸️ La rete di ife sotto terra: è il vero fungo"
+    },
+    {
+      "tipo": "indovina",
+      "immagine": "🎈",
+      "domanda": "Indovina la parola!",
+      "parola": "PROTISTI",
+      "indizio": "🧿 Hanno una sola cellula, di tipo animale o vegetale"
+    }
+  ],
+  "ricorda": [
+    "🗂️ Classificare vuol dire mettere i viventi in gruppi e dare a ogni gruppo un nome.",
+    "🔻 Dal più grande al più piccolo: regno, phylum, classe, ordine, famiglia, genere, specie. Ricorda Per Capire: Ogni Famiglia Genera Specie!",
+    "🌍 I cinque regni: monere, protisti, funghi, piante, animali.",
+    "🪀 Monere e protisti hanno una sola cellula. Le monere non hanno il nucleo.",
+    "🍄 I funghi non fanno da soli il cibo. Il vero fungo è il micelio; le spore fanno nascere funghi nuovi."
+  ],
+  "verifica": "verifiche/sci4-classificare-i-viventi.json"
+}

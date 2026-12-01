@@ -164,3 +164,9 @@ Aggiornamenti piccoli: passando come secondo argomento il `versione.json` dell'u
 - Esercizio `{ "tipo": "successione", "numeri": [234, 235, …], "mostra": [0, 1] }`: caselle in fila come nelle schede; le vuote si riempiono una alla volta col tastierino (✔ controlla, ⌫ cancella). Il suggerimento dice da quale numero partire e quanti salti fare. Facoltativi: `"colonne": 10` (tabella, per esempio da 4 901 a 5 000), `"colora": "pari"` o `"dispari"` (dopo, si toccano i numeri da colorare), `"mostra_regola": false` (nasconde "Regola: +2").
 - In una sezione `"foglio": { "immagine": "immagini/schede/….png", "titolo": "…" }` (anche più di uno, in un elenco): la scheda già pronta, che si apre a tutto schermo con Ingrandisci e Stampa. Le schede in PDF si trasformano in PNG con `pdftoppm -r 170`.
 - Esercizio `{ "tipo": "testacoda", "n": 799 }` (n finisce con 9): il trucco vedico della testa e della coda per fare +1. Si toccano i 9 della coda, si scrive col tastierino la testa + 1, poi si toccano i 9 che diventano 0. Se il numero è tutto di 9, compare la testa 0. Video: animazione `{ "tipo": "scena", "scena": "testacoda", "n": 799 }`.
+
+## Classificare i viventi (classe 4ª, dicembre 2026)
+Lezione `lezioni/sci4-classificare-i-viventi.json` (dal libro: piramide regno→specie, cinque regni, monere, protisti, funghi) con verifica.
+Scene nuove in `assets/animazioni.js`: `piramide`, `cinque_regni`, `batterio`, `fungo`.
+Esercizio nuovo `etichette`: `{"tipo":"etichette","disegno":"assets/disegni/…-numeri.svg","parti":["nome 1","nome 2",…]}` (le parole si trascinano sui numeri del disegno).
+Disegni nuovi in `assets/disegni/` (batterio, protozoo, alga-unicellulare, fungo-mucillaginoso, fungo, e le versioni con i numeri). In `Figura` alcune emoji non usate altrove mostrano questi disegni: 🪀 batterio, 🧿 protozoo, 🔆 alga unicellulare, 🍥 fungo mucillaginoso (solo dentro figure ed esercizi; nei titoli delle schede restano emoji vere).

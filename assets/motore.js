@@ -1,8 +1,8 @@
 // Motore delle lezioni: trasforma una lezione in formato JSON in una pagina interattiva.
-// Tipi di esercizio: successione, testacoda, scelta, vero_falso, abbina, categorie, ordina, completa, conta, retta, colonna, gelosia, addizione, divisione, colora_frazione, leggi_frazione, componi, scomponi, confronta.
+// Tipi di esercizio: successione, testacoda, scelta, vero_falso, abbina, categorie, etichette, ordina, completa, conta, retta, colonna, gelosia, addizione, divisione, colora_frazione, leggi_frazione, componi, scomponi, confronta.
 
 (function () {
-  const TIPI = ["successione", "testacoda", "scelta", "vero_falso", "abbina", "categorie", "ordina", "completa", "conta", "retta", "colonna", "gelosia", "addizione", "divisione", "costruisci", "equivalenza", "leggi_tabella", "componi", "scomponi", "confronta", "virgola", "colora_frazione", "leggi_frazione", ...(window.Giochi?.TIPI || [])];
+  const TIPI = ["successione", "testacoda", "scelta", "vero_falso", "abbina", "categorie", "etichette", "ordina", "completa", "conta", "retta", "colonna", "gelosia", "addizione", "divisione", "costruisci", "equivalenza", "leggi_tabella", "componi", "scomponi", "confronta", "virgola", "colora_frazione", "leggi_frazione", ...(window.Giochi?.TIPI || [])];
   const BRAVO = ["Fantastico! 🎉", "Esatto! ⭐", "Perfetto! 🌟", "Super! 🚀", "Giusto! 👏"];
   const RIPROVA = ["Quasi! Riprova 💪", "Ops, ritenta! 🙂", "Non ancora, prova di nuovo!"];
   const caso = (a) => a[Math.floor(Math.random() * a.length)];
@@ -47,6 +47,7 @@
       if (e.tipo === "vero_falso" && typeof e.corretta !== "boolean") errori.push(`${n}: "corretta" deve essere true o false.`);
       if (e.tipo === "abbina" && !(Array.isArray(e.coppie) && e.coppie.length >= 2)) errori.push(`${n}: servono almeno 2 coppie.`);
       if (e.tipo === "categorie" && !(Array.isArray(e.categorie) && Array.isArray(e.elementi) && e.elementi.every((x) => e.categorie.includes(x.categoria)))) errori.push(`${n}: categorie o elementi non validi.`);
+      if (e.tipo === "etichette" && !(/^assets\/disegni\/[\w-]+\.svg$/.test(e.disegno || "") && Array.isArray(e.parti) && e.parti.length >= 2)) errori.push(`${n}: servono "disegno" (assets/disegni/…svg) e "parti" in ordine di numero.`);
       if (e.tipo === "ordina" && !(Array.isArray(e.elementi) && e.elementi.length >= 2)) errori.push(`${n}: servono almeno 2 elementi da ordinare.`);
       if (e.tipo === "completa" && !/\[[^\]]+\]/.test(e.testo || "")) errori.push(`${n}: il testo deve avere le parole da completare tra [parentesi quadre].`);
       if (e.tipo === "conta" && !(e.oggetto && Number.isInteger(e.numero))) errori.push(`${n}: servono "oggetto" e "numero".`);
@@ -543,6 +544,34 @@
         if (cesto && scelta) metti(scelta, cesto);
       });
       trascinabile(c, ".mazzo .tessera", ".cesto", metti);
+    },
+
+    // Disegno con i numeri: metti il nome giusto su ogni numero (si può anche trascinare).
+    etichette(e, c, esito) {
+      c.innerHTML = domanda(e.domanda || "Metti il nome giusto su ogni numero.", e) +
+        `<p class="gioco-aiuto">✋ Trascina ogni parola sul numero giusto. Oppure tocca la parola e poi il numero.</p>
+         <div class="et-es"><img class="et-disegno" src="${h(e.disegno)}" alt="" draggable="false">
+         <ol class="et-posti">${e.parti.map((_, i) => `<li class="et-posto" data-i="${i}"><span class="et-n">${i + 1}</span><span class="et-nome">?</span></li>`).join("")}</ol></div>
+         <div class="mazzo trascina">${mescola(e.parti.map((t, i) => ({ t, i }))).map((o) => `<button class="tessera" data-i="${o.i}">${Figura.ricco(o.t)}</button>`).join("")}</div>`;
+      let scelta = null, fatte = 0;
+      const metti = (t, posto) => {
+        // due parti con lo stesso nome valgono uguali
+        const giusta = Figura.dividi(e.parti[+posto.dataset.i]).testo.trim() === Figura.dividi(e.parti[+t.dataset.i]).testo.trim();
+        if (giusta && !posto.classList.contains("fatto")) {
+          posto.querySelector(".et-nome").innerHTML = Figura.ricco(e.parti[+posto.dataset.i]);
+          posto.classList.add("fatto", "giusta"); t.classList.remove("scelta"); t.classList.add("usata"); t.disabled = true; esito.bene?.(posto);
+          Suono.giusto();
+          if (++fatte === e.parti.length) esito.ok();
+        } else { t.classList.remove("scelta"); esito.ko(t); }
+        scelta = null;
+      };
+      c.addEventListener("click", (ev) => {
+        const t = ev.target.closest(".mazzo .tessera");
+        if (t && !t.disabled) { scelta?.classList.remove("scelta"); scelta = t; t.classList.add("scelta"); return; }
+        const posto = ev.target.closest(".et-posto");
+        if (posto && scelta) metti(scelta, posto);
+      });
+      trascinabile(c, ".mazzo .tessera", ".et-posto", metti);
     },
 
     // Tocca le tessere nell'ordine giusto.

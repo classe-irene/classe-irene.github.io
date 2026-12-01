@@ -216,6 +216,21 @@ body.maiuscolo main { text-transform: uppercase; letter-spacing: .03em; }
 .categorie { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-top: 14px; }
 .cesto { border: 3px dashed var(--bordo); border-radius: 18px; padding: 12px; min-height: 110px; background: #FFFDF8; }
 .cesto.bersaglio { border-color: var(--tema); background: var(--tema-chiaro); }
+/* Esercizio "etichette": disegno con i numeri e posti per i nomi */
+.et-es { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: center; margin: 10px 0; }
+.et-disegno { width: min(100%, 460px); height: auto; background: #fff; border-radius: 16px; border: 2px solid var(--bordo); }
+.et-posti { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; min-width: min(100%, 260px); }
+.et-posto { display: flex; align-items: center; gap: 10px; border: 3px dashed var(--bordo); border-radius: 14px; padding: 6px 12px; min-height: 52px; background: #FFFDF8; font-weight: 800; font-size: 1.1rem; }
+.et-posto.bersaglio { border-color: var(--tema); border-style: solid; background: var(--tema-chiaro); }
+.et-posto.fatto { border-style: solid; border-color: #43A047; background: #E8F5E9; }
+.et-posto .figura.piccola { width: 34px; height: 34px; }
+.et-posto .con-figura { flex-direction: row; gap: 8px; }
+.et-n { display: grid; place-items: center; width: 34px; height: 34px; flex: none; border-radius: 50%; border: 2.5px solid #333; background: #fff; font-family: Arial, sans-serif; }
+.et-nome { color: var(--testo-tenue); }
+.et-posto.fatto .et-nome { color: var(--testo); }
+body.lim .et-disegno { width: min(48vw, 640px); }
+body.lim .et-posto { font-size: 1.5rem; min-height: 64px; }
+body.lim .et-n { width: 46px; height: 46px; font-size: 1.4rem; }
 .cesto h4 { margin: 0 0 8px; text-align: center; font-family: "Baloo 2"; font-size: 1.15rem; }
 .cesto .dentro { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
 .cesto .dentro .tessera { padding: 6px 10px; font-size: 1rem; pointer-events: none; }
@@ -1032,6 +1047,20 @@ body.lim button.foglio img { width: auto; max-width: 100%; max-height: calc(100v
 .sc-acqua { fill: #4FB3C4; opacity: .35; animation: pulsa 1.6s infinite; transform-box: fill-box; transform-origin: center; }
 .sc-evidenzia { fill: none; stroke: #FFC93C; stroke-width: 4; stroke-dasharray: 10 8; animation: scorre 1s linear infinite; }
 .sc-gelatina { fill: #FFC93C; opacity: .3; animation: pulsa 1.6s infinite; transform-box: fill-box; transform-origin: center; }
+/* Classificare i viventi: piramide, cinque regni, fungo */
+.sc-pir-vuota { fill: none; stroke: #9DB7D0; stroke-width: 3; stroke-dasharray: 8 6; }
+.sc-pir-fascia { fill: #DDF0FA; stroke: #4FA3C7; stroke-width: 3; }
+.sc-pir-fascia.ora { fill: #FFE08A; stroke: #F5A623; stroke-width: 4; }
+.sc-pir-testo { font: 700 19px "Baloo 2", sans-serif; fill: var(--testo); text-anchor: middle; }
+.sc-pir-testo .forte { font-weight: 800; fill: #C0392B; }
+.sc-pir-frase { font: 800 24px "Baloo 2", sans-serif; fill: var(--testo); }
+.sc-pir-frase .ini { fill: #E53935; font-size: 30px; }
+.sc-regno { fill: #fff; stroke-width: 3; } .sc-regno.uni { fill: #FFF1E0; stroke: #F08A24; } .sc-regno.pluri { fill: #EAF7E4; stroke: #4E9A3A; }
+.sc-graffa { fill: none; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; } .sc-graffa.uni { stroke: #F08A24; } .sc-graffa.pluri { stroke: #4E9A3A; }
+.sc-ife-luce { fill: none; stroke: #FFC93C; stroke-width: 7; stroke-linecap: round; animation: sc-luccica 1.4s ease-in-out infinite; }
+@keyframes sc-luccica { 0%, 100% { opacity: .25; } 50% { opacity: .9; } }
+.sc-spora { animation: sc-spora 3.2s linear infinite; }
+@keyframes sc-spora { from { transform: translate(0, 0); opacity: 0; } 15% { opacity: 1; } to { transform: translate(230px, 150px); opacity: 0; } }
 @keyframes sc-respira { 0%, 100% { transform: scale(.94); } 50% { transform: scale(1.06); } }
 
 /* ---------- Immagini grandi di quello che la voce sta dicendo ---------- */

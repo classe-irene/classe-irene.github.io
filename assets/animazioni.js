@@ -1667,7 +1667,179 @@
     });
   }
 
-  const SCENE = { stati: scenaStati, ciclo_acqua: scenaCicloAcqua, fotosintesi: scenaFotosintesi, seme: scenaSeme, corpo: scenaCorpo, cellula: scenaCellula, cellula_vegetale: scenaCellulaVegetale, foglia: scenaFoglia, dalla_cellula: scenaDallaCellula, numero: scenaNumero, equivalenza: scenaEquivalenza, tabella_valore: scenaTabellaValore, decimali: scenaDecimali, frazione: scenaFrazione, frazioni_equivalenti: scenaFrazioniEquivalenti, scomponi: scenaScomponi, componi: scenaComponi, confronto: scenaConfronto, fila: scenaFila, salti: scenaSalti, testacoda: scenaTestaCoda };
+  const BATTERIO = `<path d="M217.3 125.2 L231.7 130.4" stroke="#7FB3D9" stroke-width="3" stroke-linecap="round"/><path d="M187.3 145.3 L197.3 154.7" stroke="#7FB3D9" stroke-width="3" stroke-linecap="round"/><path d="M144 156.5 L147.6 168.2" stroke="#7FB3D9" stroke-width="3" stroke-linecap="round"/><path d="M96 156.5 L92.4 168.2" stroke="#7FB3D9" stroke-width="3" stroke-linecap="round"/><path d="M52.7 145.3 L42.7 154.7" stroke="#7FB3D9" stroke-width="3" stroke-linecap="round"/><path d="M22.7 125.2 L8.3 130.4" stroke="#7FB3D9" stroke-width="3" stroke-linecap="round"/><path d="M12 100 L-4 100" stroke="#7FB3D9" stroke-width="3" stroke-linecap="round"/><path d="M22.7 74.8 L8.3 69.6" stroke="#7FB3D9" stroke-width="3" stroke-linecap="round"/><path d="M52.7 54.7 L42.7 45.3" stroke="#7FB3D9" stroke-width="3" stroke-linecap="round"/><path d="M96 43.5 L92.4 31.8" stroke="#7FB3D9" stroke-width="3" stroke-linecap="round"/><path d="M144 43.5 L147.6 31.8" stroke="#7FB3D9" stroke-width="3" stroke-linecap="round"/><path d="M187.3 54.7 L197.3 45.3" stroke="#7FB3D9" stroke-width="3" stroke-linecap="round"/><path d="M217.3 74.8 L231.7 69.6" stroke="#7FB3D9" stroke-width="3" stroke-linecap="round"/><path d="M222 100 C238 78 250 124 266 100 S 290 76 300 96" fill="none" stroke="#3B7DB0" stroke-width="6" stroke-linecap="round"/><rect x="14" y="44" width="212" height="112" rx="56" fill="#9CCBEB" stroke="#3B7DB0" stroke-width="5"/><rect x="27" y="57" width="186" height="86" rx="43" fill="#FFE9B8" stroke="#E2667F" stroke-width="4"/><circle cx="80.4" cy="76.2" r="3.2" fill="#D9A55B"/><circle cx="55" cy="94.1" r="3.2" fill="#D9A55B"/><circle cx="182.7" cy="118" r="3.2" fill="#D9A55B"/><circle cx="70.9" cy="76.4" r="3.2" fill="#D9A55B"/><circle cx="77.2" cy="125.6" r="3.2" fill="#D9A55B"/><circle cx="169.3" cy="118.4" r="3.2" fill="#D9A55B"/><circle cx="165.1" cy="81.6" r="3.2" fill="#D9A55B"/><circle cx="177" cy="75.2" r="3.2" fill="#D9A55B"/><circle cx="185.2" cy="121.9" r="3.2" fill="#D9A55B"/><circle cx="181.3" cy="104.3" r="3.2" fill="#D9A55B"/><circle cx="177.3" cy="120.9" r="3.2" fill="#D9A55B"/><circle cx="69.2" cy="88.3" r="3.2" fill="#D9A55B"/><circle cx="166.9" cy="72.6" r="3.2" fill="#D9A55B"/><circle cx="51.9" cy="107.6" r="3.2" fill="#D9A55B"/><path d="M120 100 L131.3 108.5 L141.5 115.4 L149.9 119.4 L155.8 119.6 L158.6 116.2 L158.3 109.6 L155 101.3 L149.2 92.6 L141.7 85.4 L133.1 81 L124.4 80.2 L116.5 83.1 L110 89.3 L105.4 97.5 L103 106.2 L102.7 113.7 L104.3 118.6 L107.3 120 L110.9 117.5 L114.6 111.8 L117.6 103.7 L119.6 95 L120 87.3 L118.9 81.9 L116.4 80 L112.7 81.9 L108.6 87.3 L104.7 95 L101.6 103.7 L100 111.8 L100.4 117.5 L103.1 120 L108 118.6 L115 113.7 L123.4 106.2 L132.5 97.5 L141.5 89.3 L149.5 83.1 L155.7 80.2 L159.3 81 L159.8 85.4 L157.2 92.6 L151.5 101.3 L143.2 109.6 L133 116.2 L121.8 119.6 L110.5 119.4 L100.2 115.4 L91.8 108.5 L85.8 100 L82.8 91.5 L82.9 84.6 L85.9 80.6 L91.3 80.4 L98.5 83.8 L106.6 90.4 L114.7 98.7 L122.2 107.4 L128.2 114.6 L132.3 119 L134.4 119.8 L134.5 116.9 L132.9 110.7 L130.1 102.5 L126.7 93.8 L123.4 86.3 L120.8 81.4 L119.5 80 L119.7 82.5 L121.5 88.2 L124.7 96.3 L128.9 105 L133.5 112.7 L137.7 118.1 L141 120 L142.6 118.1 L142.1 112.7 L139.2 105 L134 96.3 L126.7 88.2 L117.9 82.5 L108.3 80 L98.8 81.4 L90.4 86.3 L83.9 93.8 L80.1 102.5 L79.2 110.7 L81.7 116.9 L87.2 119.8" fill="none" stroke="#7B5BD6" stroke-width="3.5" stroke-linejoin="round"/>`;
+  const FUNGO = `<path d="M150 176 C 130 200 100 205 70 230" fill="none" stroke="#F3E2C3" stroke-width="5" stroke-linecap="round"/><path d="M150 176 C 130 200 100 205 70 230" fill="none" stroke="#C9A97A" stroke-width="1.5"/><path d="M150 176 C 170 205 200 210 240 232" fill="none" stroke="#F3E2C3" stroke-width="5" stroke-linecap="round"/><path d="M150 176 C 170 205 200 210 240 232" fill="none" stroke="#C9A97A" stroke-width="1.5"/><path d="M150 176 C 150 200 140 220 150 250" fill="none" stroke="#F3E2C3" stroke-width="5" stroke-linecap="round"/><path d="M150 176 C 150 200 140 220 150 250" fill="none" stroke="#C9A97A" stroke-width="1.5"/><path d="M100 204 C 90 215 70 212 40 218" fill="none" stroke="#F3E2C3" stroke-width="5" stroke-linecap="round"/><path d="M100 204 C 90 215 70 212 40 218" fill="none" stroke="#C9A97A" stroke-width="1.5"/><path d="M200 210 C 215 222 240 220 270 214" fill="none" stroke="#F3E2C3" stroke-width="5" stroke-linecap="round"/><path d="M200 210 C 215 222 240 220 270 214" fill="none" stroke="#C9A97A" stroke-width="1.5"/><path d="M125 196 C 115 230 95 240 85 255" fill="none" stroke="#F3E2C3" stroke-width="5" stroke-linecap="round"/><path d="M125 196 C 115 230 95 240 85 255" fill="none" stroke="#C9A97A" stroke-width="1.5"/><path d="M185 205 C 190 230 210 240 215 255" fill="none" stroke="#F3E2C3" stroke-width="5" stroke-linecap="round"/><path d="M185 205 C 190 230 210 240 215 255" fill="none" stroke="#C9A97A" stroke-width="1.5"/><path d="M136 96 C 132 130 128 160 124 176 L 176 176 C 172 160 168 130 164 96 Z" fill="#F7E7C8" stroke="#B8925A" stroke-width="4"/><path d="M56 96 Q 150 132 244 96 Z" fill="#E9C9A0" stroke="#B8925A" stroke-width="3"/><path d="M64 98 L 119.9 114" stroke="#B8925A" stroke-width="1.6"/><path d="M74.8 98 L 123.7 114" stroke="#B8925A" stroke-width="1.6"/><path d="M85.6 98 L 127.5 114" stroke="#B8925A" stroke-width="1.6"/><path d="M96.4 98 L 131.2 114" stroke="#B8925A" stroke-width="1.6"/><path d="M107.2 98 L 135 114" stroke="#B8925A" stroke-width="1.6"/><path d="M118 98 L 138.8 114" stroke="#B8925A" stroke-width="1.6"/><path d="M128.8 98 L 142.6 114" stroke="#B8925A" stroke-width="1.6"/><path d="M139.6 98 L 146.4 114" stroke="#B8925A" stroke-width="1.6"/><path d="M150.4 98 L 150.1 114" stroke="#B8925A" stroke-width="1.6"/><path d="M161.2 98 L 153.9 114" stroke="#B8925A" stroke-width="1.6"/><path d="M172 98 L 157.7 114" stroke="#B8925A" stroke-width="1.6"/><path d="M182.8 98 L 161.5 114" stroke="#B8925A" stroke-width="1.6"/><path d="M193.6 98 L 165.3 114" stroke="#B8925A" stroke-width="1.6"/><path d="M204.4 98 L 169 114" stroke="#B8925A" stroke-width="1.6"/><path d="M215.2 98 L 172.8 114" stroke="#B8925A" stroke-width="1.6"/><path d="M226 98 L 176.6 114" stroke="#B8925A" stroke-width="1.6"/><path d="M236.8 98 L 180.4 114" stroke="#B8925A" stroke-width="1.6"/><path d="M50 98 C 60 40 110 18 150 18 C 190 18 240 40 250 98 Q 150 112 50 98 Z" fill="#C8834A" stroke="#8A5228" stroke-width="5"/><ellipse cx="112" cy="46" rx="22" ry="9" fill="#E0A574" opacity=".8"/><ellipse cx="185" cy="58" rx="14" ry="6" fill="#E0A574" opacity=".8"/>`;
+  const IFE = ["M150 176 C 130 200 100 205 70 230", "M150 176 C 170 205 200 210 240 232", "M150 176 C 150 200 140 220 150 250", "M100 204 C 90 215 70 212 40 218", "M200 210 C 215 222 240 220 270 214", "M125 196 C 115 230 95 240 85 255", "M185 205 C 190 230 210 240 215 255"];
+  /* ---------- Classificare i viventi (classe 4ª): piramide, cinque regni, monere, funghi ---------- */
+  const disegno = (nome, x, y, w, h, extra = "") => `<image href="assets/disegni/${nome}.svg" x="${x}" y="${y}" width="${w}" height="${h}" ${extra}/>`;
+  const righe = (x, y, testo, cls = "sc-parola", alto = 26) => `<text class="${cls}">${String(testo).split("\n").map((r, i) => `<tspan x="${x}" y="${y + i * alto}">${r}</tspan>`).join("")}</text>`;
+
+  // La piramide rovesciata: dal regno (gruppo grandissimo) alla specie (gruppo piccolissimo).
+  const LIVELLI = [
+    ["REGNO", "Animali", [["🦈", "squalo"], ["🪼", "medusa"], ["🐝", "ape"], ["🐺", "lupo"]], "si somigliano\npoco"],
+    ["PHYLUM", "Cordati", [["🐟", "pesce"], ["🐦", "uccello"], ["🧍", "persona"]], "colonna\nvertebrale"],
+    ["CLASSE", "Mammiferi", [["🐻", "orso"], ["🦭", "foca"], ["🐈", "gatto"], ["🐕", "cane"]], "allattano\ni piccoli"],
+    ["ORDINE", "Carnivori", [["🐻", "orso"], ["🐈", "gatto"], ["🐺", "lupo"]], "mangiano\nla carne"],
+    ["FAMIGLIA", "Canidi", [["🦊", "volpe"], ["🐺", "lupo"], ["🐕", "cane"]], "si somigliano\ncome cugini"],
+    ["GENERE", "Canis", [["🐺", "lupo"], ["🐕", "cane"]], "parenti\nstrettissimi"],
+    ["SPECIE", "Lupo", [["🐺", "lupo"], ["🐺", "lupa"]], "possono avere\ncuccioli insieme"],
+  ];
+  const FRASE_PIRAMIDE = ["Ricorda", "Per", "Capire:", "Ogni", "Famiglia", "Genera", "Specie"];
+  function scenaPiramide() {
+    const CX = 205, fascia = (k) => { const w = 390 - k * 38, y = 26 + k * 50; return { x: CX - w / 2, y, w, h: 44 }; };
+    const POS = { 4: [[475, 90], [570, 90], [475, 200], [570, 200]], 3: [[475, 90], [570, 90], [522, 200]], 2: [[475, 140], [570, 140]] };
+    const pezzi = [
+      { da: 0, svg: `<rect x="0" y="0" width="620" height="400" class="sc-cielo"/>` },
+      { da: 0, a: 0, svg: LIVELLI.map((_, k) => { const f = fascia(k); return `<rect x="${f.x}" y="${f.y}" width="${f.w}" height="${f.h}" rx="10" class="sc-pir-vuota"/>`; }).join("")
+        + righe(510, 60, "gruppo\npiù grande") + `<path d="M510 110 V 290" class="sc-freccia sequenza"/>` + righe(510, 340, "gruppo\npiù piccolo") },
+    ];
+    LIVELLI.forEach(([nome, chi, figure, perche], k) => {
+      const f = fascia(k);
+      const testo = `<text x="${CX}" y="${f.y + 30}" class="sc-pir-testo"><tspan class="forte">${nome}</tspan> ${chi}</text>`;
+      pezzi.push({ da: k + 1, svg: `<rect x="${f.x}" y="${f.y}" width="${f.w}" height="${f.h}" rx="10" class="sc-pir-fascia"/>` + testo });
+      pezzi.push({ da: k + 1, a: k + 1, svg: `<rect x="${f.x}" y="${f.y}" width="${f.w}" height="${f.h}" rx="10" class="sc-pir-fascia ora"/>` + testo
+        + `<rect x="428" y="22" width="186" height="368" rx="18" class="sc-riquadro"/>`
+        + figure.map(([e, n], i) => { const [x, y] = POS[figure.length][i]; return `<g class="sc-entra" style="animation-delay:${(i * 0.25).toFixed(2)}s">${fig(e, x, y - 8, 74)}</g><text x="${x}" y="${y + 46}" class="sc-etichetta piccola">${n}</text>`; }).join("")
+        + righe(521, 300, perche, "sc-parola", 28) });
+    });
+    pezzi.push({ da: LIVELLI.length + 1, svg: FRASE_PIRAMIDE.map((p, k) => { const f = fascia(k); return `<text x="${f.x + f.w + 14}" y="${f.y + 32}" class="sc-pir-frase"><tspan class="ini">${p[0]}</tspan>${p.slice(1)}</text>`; }).join("") });
+    return {
+      viewBox: "0 0 620 400",
+      pezzi,
+      passi: [
+        "Gli scienziati mettono i viventi in gruppi, come in tante scatole. Si parte dal gruppo più grande e si scende fino al gruppo più piccolo.",
+        "In alto c'è il regno. Il regno degli animali è un gruppo grandissimo: lo squalo, la medusa, l'ape e il lupo sono tutti animali, ma si somigliano poco.",
+        "Scendiamo. Ecco il phylum: qui ci sono gli animali con la colonna vertebrale, come i pesci, gli uccelli e le persone.",
+        "Poi c'è la classe. I mammiferi allattano i piccoli, hanno il sangue caldo e i peli. Per esempio l'orso, la foca, il gatto e il cane.",
+        "Poi c'è l'ordine. I carnivori mangiano la carne e hanno denti affilati.",
+        "Poi c'è la famiglia. I canidi si somigliano come cugini: la volpe, il lupo e il cane.",
+        "Poi c'è il genere. Il lupo e il cane sono parenti strettissimi.",
+        "In fondo c'è la specie: il lupo. È un gruppo piccolissimo. I lupi sono molto simili e possono avere cuccioli tra loro.",
+        "Per ricordare l'ordine, c'è una frase magica: Ricorda Per Capire: Ogni Famiglia Genera Specie! Regno, phylum, classe, ordine, famiglia, genere, specie.",
+      ],
+    };
+  }
+
+  // I cinque regni: unicellulari (monere, protisti) e pluricellulari (funghi, piante, animali).
+  function scenaCinqueRegni() {
+    const REGNI = [
+      ["Monere", [["🪀", "batterio"], ["🦠", "batteri"]], "uni"],
+      ["Protisti", [["🧿", "protozoo"], ["🔆", "alga"]], "uni"],
+      ["Funghi", [["🍄", "fungo"], ["fungo", "micelio"]], "pluri"],
+      ["Piante", [["🌳", "albero"], ["🌿", "erba"]], "pluri"],
+      ["Animali", [["🐒", "scimmia"], ["🦀", "granchio"]], "pluri"],
+    ];
+    const X = (k) => 8 + k * 122;
+    const pezzi = [
+      { da: 0, svg: `<rect x="0" y="0" width="620" height="400" class="sc-cielo"/>` },
+      { da: 0, a: 0, svg: REGNI.map((_, k) => `<rect x="${X(k)}" y="118" width="116" height="270" rx="14" class="sc-pir-vuota"/><text x="${X(k) + 58}" y="270" class="sc-etichetta">?</text>`).join("")
+        + `<text x="310" y="70" class="sc-pir-frase" text-anchor="middle">5 regni</text>` },
+    ];
+    REGNI.forEach(([nome, figure, tipo], k) => {
+      const x = X(k), cx = x + 58;
+      const figs = figure.map(([e, n], i) => {
+        const y = 205 + i * 98;
+        const im = e === "fungo" ? disegno("fungo", cx - 42, y - 44, 84, 73) : e === "🪀" ? disegno("batterio", cx - 52, y - 56, 104, 104) : fig(e, cx, y - 6, 72);
+        return `<g class="sc-entra" style="animation-delay:${(i * 0.3).toFixed(2)}s">${im}</g><text x="${cx}" y="${y + 44}" class="sc-etichetta piccola">${n}</text>`;
+      }).join("");
+      pezzi.push({ da: k + 1, svg: `<rect x="${x}" y="118" width="116" height="270" rx="14" class="sc-regno ${tipo}"/><text x="${cx}" y="150" class="sc-etichetta">${nome}</text>` + figs });
+      pezzi.push({ da: k + 1, a: k + 1, svg: `<rect x="${x - 3}" y="115" width="122" height="276" rx="16" class="sc-evidenzia"/>` });
+    });
+    pezzi.push({ da: 6, svg: `<path d="M${X(0) + 6} 108 V 92 H ${X(1) + 110} V 108" class="sc-graffa uni"/><text x="${(X(0) + X(1) + 116) / 2}" y="80" class="sc-pir-frase" text-anchor="middle" fill="#C25E00">unicellulari</text>`
+      + `<path d="M${X(2) + 6} 108 V 92 H ${X(4) + 110} V 108" class="sc-graffa pluri"/><text x="${(X(2) + X(4) + 116) / 2}" y="80" class="sc-pir-frase" text-anchor="middle" fill="#2E7D32">pluricellulari</text>`
+      + `<text x="${(X(0) + X(1) + 116) / 2}" y="38" class="sc-etichetta piccola">una sola cellula</text><text x="${(X(2) + X(4) + 116) / 2}" y="38" class="sc-etichetta piccola">tante cellule</text>` });
+    return {
+      viewBox: "0 0 620 400",
+      pezzi,
+      passi: [
+        "Tutti i viventi della Terra sono divisi in cinque grandi gruppi: i cinque regni.",
+        "Il regno delle monere: sono i batteri. Hanno una sola cellula, piccola e semplice.",
+        "Il regno dei protisti: anche loro hanno una sola cellula. Vivono quasi tutti nell'acqua.",
+        "Il regno dei funghi: i funghi non sono piante! Non sanno fare da soli il loro cibo.",
+        "Il regno delle piante: fanno da sole il loro cibo, con la luce del sole.",
+        "Il regno degli animali: si muovono e mangiano altri viventi.",
+        "Monere e protisti sono unicellulari: hanno una sola cellula. Funghi, piante e animali sono pluricellulari: sono fatti di tante cellule.",
+      ],
+    };
+  }
+
+  // Le monere: la cellula di un batterio, parte per parte.
+  function scenaBatterio() {
+    const X = 70, Y = 22, S = 1.5;
+    const p = (x, y) => [X + x * S, Y + y * S];
+    const dentro = (svg) => `<g transform="translate(${X} ${Y}) scale(${S})">${svg}</g>`;
+    const tira = (bx, by, lx, ly, t, da, a) => { const [x, y] = p(bx, by); return { da, a, svg: linea(x, y, lx, ly) + parola(lx, ly + (ly > y ? 22 : -6), t) }; };
+    return {
+      viewBox: "0 0 620 400",
+      pezzi: [
+        { da: 0, svg: `<rect x="0" y="0" width="620" height="400" class="sc-cielo"/>` },
+        { da: 0, a: 5, svg: dentro(BATTERIO) },
+        { da: 0, a: 0, svg: fig("🔬", 560, 330, 80) + parola(330, 375, "un batterio, ingrandito tantissimo") },
+        { da: 1, a: 1, svg: dentro(`<rect x="14" y="44" width="212" height="112" rx="56" class="sc-evidenzia"/>`) },
+        tira(40, 52, 110, 40, "parete", 1, 5),
+        { da: 2, a: 2, svg: dentro(`<rect x="27" y="57" width="186" height="86" rx="43" class="sc-evidenzia"/>`) },
+        tira(52, 136, 110, 330, "membrana", 2, 5),
+        { da: 3, a: 3, svg: dentro(`<rect x="27" y="57" width="186" height="86" rx="43" class="sc-gelatina"/>`) },
+        tira(176, 128, 300, 340, "citoplasma", 3, 5),
+        { da: 4, a: 4, svg: dentro(`<ellipse cx="120" cy="100" rx="50" ry="28" class="sc-alone"/>`) },
+        tira(140, 84, 330, 40, "nucleoide", 4, 5),
+        { da: 5, a: 5, svg: dentro(`<ellipse cx="262" cy="98" rx="40" ry="26" class="sc-alone"/>`) },
+        tira(270, 104, 540, 300, "flagello", 5, 5),
+        { da: 6, svg: `<g class="sc-entra">${fig("🌍", 110, 170, 120)}</g><g class="sc-entra" style="animation-delay:.3s">${fig("🌊", 250, 170, 100)}</g><g class="sc-entra" style="animation-delay:.6s">${fig("🌱", 370, 170, 100)}</g><g class="sc-entra" style="animation-delay:.9s">${fig("🥛", 500, 170, 100)}</g>`
+          + parola(110, 270, "antichissimi") + parola(250, 270, "acqua") + parola(370, 270, "terreno") + parola(500, 270, "yogurt") + parola(310, 350, "i batteri sono dappertutto!") },
+      ],
+      passi: [
+        "Ecco una monera: un batterio, ingrandito tantissimo. È fatto di una sola cellula, piccola e semplice.",
+        "Fuori c'è la parete: uno strato rigido che protegge il batterio.",
+        "Sotto la parete c'è la membrana cellulare.",
+        "Dentro c'è il citoplasma, morbido come una gelatina.",
+        "Nel citoplasma c'è il nucleoide: tiene le istruzioni per la vita della cellula. Attenzione: non è chiuso dentro un nucleo!",
+        "Il flagello è una codina che fa muovere il batterio. Non tutti i batteri ce l'hanno.",
+        "I batteri sono i viventi più antichi della Terra. Sono dappertutto: nell'acqua, nel terreno e anche nello yogurt!",
+      ],
+    };
+  }
+
+  // Il fungo: ife e micelio sotto terra, corpo fruttifero, spore, un fungo nuovo.
+  function scenaFungo() {
+    const X = 30, Y = 20, S = 1.35;
+    const p = (x, y) => [X + x * S, Y + y * S];
+    const dentro = (svg) => `<g transform="translate(${X} ${Y}) scale(${S})">${svg}</g>`;
+    const suolo = Y + 170 * S;
+    const tira = (bx, by, lx, ly, t, da, a) => { const [x, y] = p(bx, by); return { da, a, svg: linea(x, y, lx - 40, ly - 8) + parola(lx + 10, ly, t) }; };
+    let spore = "";
+    for (let k = 0; k < 12; k++) {
+      const [x, y] = p(150 + (k % 6) * 15, 110);
+      spore += `<circle cx="${x}" cy="${y}" r="4.5" fill="#5D4330" class="sc-spora" style="animation-delay:-${(k * 0.27).toFixed(2)}s"/>`;
+    }
+    return {
+      viewBox: "0 0 620 400",
+      pezzi: [
+        { da: 0, svg: `<rect x="0" y="0" width="620" height="400" class="sc-cielo"/><rect x="0" y="${suolo}" width="620" height="${400 - suolo}" class="sc-terra"/><rect x="0" y="${suolo - 8}" width="620" height="16" rx="8" class="sc-prato"/>` + dentro(FUNGO) },
+        { da: 0, a: 0, svg: parola(520, 100, "nel bosco") + fig("🌲", 525, 180, 120) },
+        { da: 1, a: 2, svg: dentro(IFE.map((d) => `<path d="${d}" class="sc-ife-luce"/>`).join("")) },
+        tira(240, 232, 520, 335, "ife", 1, 1),
+        { da: 2, a: 4, svg: dentro(`<ellipse cx="155" cy="222" rx="125" ry="38" class="sc-alone"/>`) + parola(520, 380, "micelio") },
+        tira(215, 55, 520, 70, "cappello", 3, 4),
+        tira(205, 104, 520, 145, "lamelle", 3, 4),
+        tira(164, 140, 520, 215, "gambo", 3, 4),
+        { da: 3, a: 3, svg: parola(250, 22, "corpo fruttifero") },
+        { da: 4, a: 5, svg: spore },
+        { da: 4, a: 4, svg: parola(300, 22, "le spore volano via") },
+        { da: 5, svg: `<g class="sc-entra">${`<g transform="translate(500 ${suolo - 74}) scale(.4)">${FUNGO}</g>`}</g>` + parola(300, 22, "nasce un fungo nuovo!") },
+      ],
+      passi: [
+        "Nel bosco vediamo un fungo. Ma il fungo è molto più grande di così: una parte è nascosta sotto terra!",
+        "Sotto terra ci sono tanti filamenti sottili: si chiamano ife.",
+        "Tutte le ife insieme formano una rete: il micelio. Il micelio è il vero fungo: prende il nutrimento dal terreno.",
+        "Il micelio fa crescere la parte che vediamo: il corpo fruttifero. Ha il cappello, le lamelle e il gambo.",
+        "Sotto il cappello, nelle lamelle, nascono le spore: sono piccolissime. Il vento le porta lontano.",
+        "Quando una spora cade su un terreno umido, nascono nuove ife. E poi spunta un fungo nuovo!",
+      ],
+    };
+  }
+
+  const SCENE = { stati: scenaStati, ciclo_acqua: scenaCicloAcqua, fotosintesi: scenaFotosintesi, seme: scenaSeme, corpo: scenaCorpo, cellula: scenaCellula, cellula_vegetale: scenaCellulaVegetale, foglia: scenaFoglia, dalla_cellula: scenaDallaCellula, numero: scenaNumero, equivalenza: scenaEquivalenza, tabella_valore: scenaTabellaValore, decimali: scenaDecimali, frazione: scenaFrazione, frazioni_equivalenti: scenaFrazioniEquivalenti, scomponi: scenaScomponi, componi: scenaComponi, confronto: scenaConfronto, fila: scenaFila, salti: scenaSalti, testacoda: scenaTestaCoda, piramide: scenaPiramide, cinque_regni: scenaCinqueRegni, batterio: scenaBatterio, fungo: scenaFungo };
   function disegnaScena(palco, sc, n) {
     let svg = palco.querySelector("svg.scena");
     if (!svg) {

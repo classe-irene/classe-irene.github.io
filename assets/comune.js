@@ -491,7 +491,10 @@ window.Figura = (() => {
   const RE_UNA = new RegExp(EMO, "gu");
   const nomeFile = (e) => [...e].map((c) => c.codePointAt(0).toString(16).padStart(4, "0")).join("-");
   // Disegni fatti a mano per le cose che non hanno un'emoji giusta (🧫 = cellula animale, 🥬 = cellula vegetale).
-  const DISEGNI = { "🧫": "assets/disegni/cellula.svg", "🥬": "assets/disegni/cellula-vegetale.svg" };
+  // Disegni fatti da noi al posto di alcune emoji (scelte tra quelle che le lezioni non usano):
+  // 🪀 batterio (monera), 🧿 protozoo, 🔆 alga unicellulare, 🍥 fungo mucillaginoso.
+  const DISEGNI = { "🧫": "assets/disegni/cellula.svg", "🥬": "assets/disegni/cellula-vegetale.svg",
+    "🪀": "assets/disegni/batterio.svg", "🧿": "assets/disegni/protozoo.svg", "🔆": "assets/disegni/alga-unicellulare.svg", "🍥": "assets/disegni/fungo-mucillaginoso.svg" };
   function file(emoji) {
     if (DISEGNI[emoji]) return DISEGNI[emoji];
     const set = window.EMOJI_DISPONIBILI;

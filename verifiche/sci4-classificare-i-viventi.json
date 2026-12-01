@@ -1,0 +1,294 @@
+{
+  "titolo": "Classificare i viventi",
+  "emoji": "🗂️",
+  "materia": "scienze",
+  "classe": 4,
+  "obiettivi": [
+    "sapere che cosa vuol dire classificare i viventi",
+    "mettere in ordine i gruppi dal regno alla specie",
+    "riconoscere i cinque regni, unicellulari e pluricellulari",
+    "conoscere le caratteristiche di monere, protisti e funghi"
+  ],
+  "consegna": "Leggi con calma. Guarda bene i disegni.",
+  "domande": [
+    {
+      "tipo": "scelta",
+      "immagine": "🗂️",
+      "testo": "Che cosa vuol dire classificare i viventi?",
+      "opzioni": [
+        "🗂️ metterli in gruppi e dare a ogni gruppo un nome",
+        "🔬 guardarli al microscopio",
+        "🎨 disegnarli tutti"
+      ],
+      "corretta": 0
+    },
+    {
+      "tipo": "ordina",
+      "immagine": "🔻",
+      "testo": "Numera i gruppi dal più grande (1) al più piccolo (7).",
+      "elementi": [
+        "regno",
+        "phylum",
+        "classe",
+        "ordine",
+        "famiglia",
+        "genere",
+        "specie"
+      ]
+    },
+    {
+      "tipo": "completa",
+      "immagine": "✏️",
+      "testo": "Completa con le parole giuste.",
+      "frase": "Il gruppo più grande è il ___. Il gruppo più piccolo è la ___: viventi molto simili che possono avere figli insieme.",
+      "soluzioni": [
+        "regno",
+        "specie"
+      ],
+      "parole": [
+        "regno",
+        "specie",
+        "famiglia"
+      ]
+    },
+    {
+      "tipo": "classifica",
+      "immagine": "🧺",
+      "testo": "Scrivi ogni regno nella colonna giusta.",
+      "categorie": [
+        "1️⃣ Unicellulari (una sola cellula)",
+        "🔢 Pluricellulari (tante cellule)"
+      ],
+      "elementi": [
+        {
+          "testo": "monere",
+          "categoria": "1️⃣ Unicellulari (una sola cellula)"
+        },
+        {
+          "testo": "protisti",
+          "categoria": "1️⃣ Unicellulari (una sola cellula)"
+        },
+        {
+          "testo": "funghi",
+          "categoria": "🔢 Pluricellulari (tante cellule)"
+        },
+        {
+          "testo": "piante",
+          "categoria": "🔢 Pluricellulari (tante cellule)"
+        },
+        {
+          "testo": "animali",
+          "categoria": "🔢 Pluricellulari (tante cellule)"
+        }
+      ]
+    },
+    {
+      "tipo": "etichette",
+      "immagine": "🪀",
+      "testo": "Scrivi il nome di ogni parte del batterio.",
+      "disegno": "assets/disegni/batterio-numeri.svg",
+      "parti": [
+        "parete",
+        "membrana",
+        "citoplasma",
+        "nucleoide",
+        "flagello"
+      ]
+    },
+    {
+      "tipo": "vero_falso",
+      "immagine": "⚖️",
+      "affermazioni": [
+        {
+          "testo": "La cellula delle monere ha un nucleo grande.",
+          "vero": false
+        },
+        {
+          "testo": "I cianobatteri producono ossigeno.",
+          "vero": true
+        },
+        {
+          "testo": "Tutti i batteri fanno male.",
+          "vero": false
+        },
+        {
+          "testo": "Le alghe unicellulari hanno la cellula di tipo vegetale.",
+          "vero": true
+        },
+        {
+          "testo": "I funghi hanno i cloroplasti.",
+          "vero": false
+        }
+      ]
+    },
+    {
+      "tipo": "collega",
+      "immagine": "🔗",
+      "testo": "Unisci ogni protista alla sua descrizione.",
+      "coppie": [
+        [
+          "alghe unicellulari",
+          "fanno la fotosintesi"
+        ],
+        [
+          "protozoi",
+          "catturano il cibo"
+        ],
+        [
+          "plasmodio",
+          "porta la malaria"
+        ],
+        [
+          "funghi mucillaginosi",
+          "gelatina che striscia"
+        ]
+      ]
+    },
+    {
+      "tipo": "etichette",
+      "immagine": "🍄",
+      "testo": "Scrivi il nome di ogni parte del fungo.",
+      "disegno": "assets/disegni/fungo-numeri.svg",
+      "parti": [
+        "cappello",
+        "lamelle",
+        "gambo",
+        "ife",
+        "spore"
+      ]
+    },
+    {
+      "tipo": "completa",
+      "immagine": "✏️",
+      "testo": "Completa con le parole giuste.",
+      "frase": "Le ___ sono filamenti sotto terra. Tutte insieme formano il ___, il vero fungo. Il vento porta lontano le ___.",
+      "soluzioni": [
+        "ife",
+        "micelio",
+        "spore"
+      ],
+      "parole": [
+        "ife",
+        "micelio",
+        "spore",
+        "lamelle"
+      ]
+    },
+    {
+      "tipo": "risposta",
+      "immagine": "💬",
+      "testo": "Perché i funghi non sono piante? Rispondi con le tue parole."
+    }
+  ],
+  "domande_facilitate": [
+    {
+      "tipo": "scelta",
+      "immagine": "🗂️",
+      "testo": "Classificare vuol dire…",
+      "opzioni": [
+        "🗂️ mettere in gruppi",
+        "🎨 disegnare"
+      ],
+      "corretta": 0
+    },
+    {
+      "tipo": "ordina",
+      "immagine": "🔻",
+      "testo": "Numera dal più grande (1) al più piccolo (3).",
+      "elementi": [
+        "regno",
+        "famiglia",
+        "specie"
+      ]
+    },
+    {
+      "tipo": "classifica",
+      "immagine": "🧺",
+      "testo": "Scrivi ogni regno nella colonna giusta.",
+      "categorie": [
+        "1️⃣ Una sola cellula",
+        "🔢 Tante cellule"
+      ],
+      "elementi": [
+        {
+          "testo": "monere",
+          "categoria": "1️⃣ Una sola cellula"
+        },
+        {
+          "testo": "protisti",
+          "categoria": "1️⃣ Una sola cellula"
+        },
+        {
+          "testo": "piante",
+          "categoria": "🔢 Tante cellule"
+        },
+        {
+          "testo": "animali",
+          "categoria": "🔢 Tante cellule"
+        }
+      ]
+    },
+    {
+      "tipo": "etichette",
+      "immagine": "🍄",
+      "testo": "Scrivi il nome di ogni parte del fungo.",
+      "disegno": "assets/disegni/fungo-numeri.svg",
+      "parti": [
+        "cappello",
+        "lamelle",
+        "gambo",
+        "ife",
+        "spore"
+      ],
+      "parole": [
+        "gambo",
+        "spore",
+        "cappello",
+        "ife",
+        "lamelle"
+      ]
+    },
+    {
+      "tipo": "vero_falso",
+      "immagine": "⚖️",
+      "affermazioni": [
+        {
+          "testo": "I batteri sono monere.",
+          "vero": true
+        },
+        {
+          "testo": "I funghi sono piante.",
+          "vero": false
+        },
+        {
+          "testo": "Molti protisti vivono nell'acqua.",
+          "vero": true
+        }
+      ]
+    },
+    {
+      "tipo": "collega",
+      "immagine": "🔗",
+      "testo": "Unisci.",
+      "coppie": [
+        [
+          "batterio",
+          "monere"
+        ],
+        [
+          "alga unicellulare",
+          "protisti"
+        ],
+        [
+          "porcino",
+          "funghi"
+        ]
+      ]
+    },
+    {
+      "tipo": "disegna",
+      "immagine": "🎨",
+      "testo": "Disegna un fungo. Scrivi: cappello, gambo, ife."
+    }
+  ]
+}
